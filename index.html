@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fierce Travel Services | رحلات منظمة • عمرة وحج • حجز فنادق وتذاكر</title>
+  <link rel="icon" type="image/jpeg" href="https://i.ibb.co/QF3SfNdS/920280902-122149884639220381-1688853771897986552-n.jpg">
+  <link rel="apple-touch-icon" href="https://i.ibb.co/QF3SfNdS/920280902-122149884639220381-1688853771897986552-n.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            en: ['Plus Jakarta Sans', 'sans-serif']
+          },
+          colors: {
+            brandNavy: '#071936',
+            brandBlue: '#004E98',
+            brandSky: '#00A8E8',
+            brandCrimson: '#D90429',
+            brandCrimsonDark: '#B00220',
+            surfaceLight: '#F8FBFF'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #F8FBFF;
+      color: #071936;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    .hero-mesh {
+      background-color: #071936;
+      background-image: 
+        radial-gradient(at 85% 15%, rgba(0, 168, 232, 0.28) 0px, transparent 50%),
+        radial-gradient(at 15% 85%, rgba(217, 4, 41, 0.18) 0px, transparent 50%),
+        linear-gradient(135deg, #071936 0%, #0A2756 60%, #004E98 100%);
+    }
+    .btn-crimson {
+      background: linear-gradient(135deg, #D90429 0%, #EF233C 100%);
+      box-shadow: 0 12px 24px -6px rgba(217, 4, 41, 0.35);
+      transition: all 0.25s ease;
+    }
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px -6px rgba(217, 4, 41, 0.45);
+    }
+    .pro-card {
+      background: #FFFFFF;
+      border: 1px solid #E2ECF7;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pro-card:hover {
+      transform: translateY(-5px);
+      border-color: #00A8E8;
+      box-shadow: 0 20px 40px -15px rgba(7, 25, 54, 0.12);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandCrimson selection:text-white">
+
+  <!-- الهيدر النظيف -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3.5">
+        <img 
+          src="https://i.ibb.co/QF3SfNdS/920280902-122149884639220381-1688853771897986552-n.jpg" 
+          alt="Fierce Travel Services" 
+          class="h-12 w-auto object-contain"
+        />
+        <div class="hidden sm:block border-r border-slate-200 pr-3.5">
+          <span class="font-en block text-base font-extrabold text-brandNavy tracking-tight leading-none">FIERCE</span>
+          <span class="font-en block text-xs font-bold text-brandCrimson mt-1">Travel Services</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-[13px] font-bold text-slate-700">
+        <a href="#services" class="hover:text-brandBlue transition">خدماتنا</a>
+        <a href="#offers" class="hover:text-brandBlue transition">العروض السياحية</a>
+        <a href="#guarantees" class="hover:text-brandBlue transition">لماذا نحن</a>
+        <a href="#booking" class="hover:text-brandBlue transition">طلب حجز</a>
+        <a href="#contact" class="hover:text-brandBlue transition">الموقع والتواصل</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#admin" onclick="toggleAdmin()" class="text-xs font-bold text-slate-400 hover:text-brandNavy px-3 py-2 rounded-lg border border-slate-200 transition">
+          الإدارة
+        </a>
+        <a href="tel:+213795293038" dir="ltr" class="hidden md:inline-flex items-center gap-2 text-xs font-extrabold text-brandNavy bg-slate-100 hover:bg-slate-200/70 px-4 py-2.5 rounded-xl transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-brandBlue"></i>
+          <span>0795 29 30 38</span>
+        </a>
+        <a href="https://wa.me/213777854995?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20Fierce%20Travel%20Services%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%AD%D8%AC%D8%B2." target="_blank" rel="noopener" class="btn-crimson text-white font-extrabold text-xs px-5 py-2.5 rounded-xl inline-flex items-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>تواصل واتساب</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- القسم الأول: واجهة احترافية متوازنة (Split Hero) -->
+  <section class="hero-mesh text-white relative overflow-hidden py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- العمود النصي -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full text-xs font-bold text-sky-200">
+            <span class="w-2 h-2 rounded-full bg-brandSky"></span>
+            <span>وكالة سياحة وأسفار معتمدة • قسنطينة</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-black leading-[1.22] tracking-tight">
+            رحلتك القادمة تبدأ بتخطيط <span class="text-brandSky">احترافي</span> وراحة بال تامة.
+          </h1>
+
+          <p class="text-slate-200 text-sm sm:text-base leading-relaxed font-normal max-w-xl">
+            نرافقكم في تنظيم الرحلات السياحية داخل وخارج البلاد، برامج العمرة والحج، حجز الفنادق وتذاكر الطيران، وتقديم الاستشارات السياحية الدقيقة بأعلى معايير الجودة.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#booking" class="btn-crimson text-white font-extrabold text-sm px-7 py-3.5 rounded-xl inline-flex items-center gap-2">
+              <span>احجز رحلتك الآن</span>
+              <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            </a>
+            <a href="#offers" class="bg-white/10 hover:bg-white hover:text-brandNavy border border-white/20 text-white font-bold text-sm px-6 py-3.5 rounded-xl transition">
+              استكشف العروض
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/10">
+            <div>
+              <span class="block text-lg sm:text-xl font-black text-white">عمرة وحج</span>
+              <span class="text-xs text-slate-300">برامج ميسّرة ومرافقة</span>
+            </div>
+            <div>
+              <span class="block text-lg sm:text-xl font-black text-white">رحلات منظمة</span>
+              <span class="text-xs text-slate-300">وجهات محلية ودولية</span>
+            </div>
+            <div>
+              <span class="block text-lg sm:text-xl font-black text-white">حجز فوري</span>
+              <span class="text-xs text-slate-300">تذاكر طيران وفنادق</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- العمود البصري (صور سياحية نظيفة 100% بدون أي شعارات أخرى) -->
+        <div class="lg:col-span-6">
+          <div class="grid grid-cols-12 gap-4 items-center">
+            <div class="col-span-7">
+              <div class="rounded-3xl overflow-hidden shadow-2xl border border-white/15 h-[360px] sm:h-[420px] relative">
+                <img 
+                  src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85" 
+                  alt="رحلات جوية Fierce Travel" 
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-brandNavy/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-5 right-5 left-5 bg-white/95 backdrop-blur-md text-brandNavy p-4 rounded-2xl shadow-lg flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-brandBlue/10 text-brandBlue flex items-center justify-center shrink-0">
+                    <i data-lucide="plane-takeoff" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <span class="block text-xs font-black">تذاكر طيران وحجوزات دولية</span>
+                    <span class="block text-[11px] text-slate-500 font-semibold">أفضل المسارات والأسعار التنافسية</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-5 space-y-4">
+              <div class="rounded-3xl overflow-hidden shadow-xl border border-white/15 h-[195px]">
+                <img 
+                  src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=800&q=85" 
+                  alt="برامج العمرة والحج" 
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="rounded-3xl overflow-hidden shadow-xl border border-white/15 h-[205px]">
+                <img 
+                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=85" 
+                  alt="حجز الفنادق والمنتجعات" 
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم الثاني: خدمات الوكالة بأيقونات متجهة احترافية -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+    <div class="max-w-2xl mb-12">
+      <span class="text-xs font-extrabold text-brandCrimson tracking-wide uppercase block mb-2">خدماتنا المتكاملة</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-brandNavy">حلول سياحية شاملة لكل مسافر</h2>
+      <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+        نضع خبرتنا بين يديك لتنظيم كافة تفاصيل سفرك بدقة وموثوقية عالية.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <!-- 1 -->
+      <div class="pro-card rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center mb-5">
+            <i data-lucide="globe" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-base font-black text-brandNavy mb-2">رحلات منظمة</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            رحلات سياحية متكاملة داخل وخارج البلاد تشمل النقل، الإقامة، والبرنامج السياحي.
+          </p>
+        </div>
+        <a href="#booking" onclick="setService('رحلة منظمة داخل أو خارج البلاد')" class="mt-6 text-xs font-extrabold text-brandBlue hover:text-brandCrimson inline-flex items-center gap-1.5 transition">
+          <span>احجز الآن</span>
+          <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <!-- 2 -->
+      <div class="pro-card rounded-2xl p-6 flex flex-col justify-between border-brandSky/50 bg-sky-50/30">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-brandBlue text-white flex items-center justify-center mb-5">
+            <i data-lucide="compass" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-base font-black text-brandNavy mb-2">العمرة والحج</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            تنظيم رحلات العمرة والحج مع فنادق قريبة من الحرمين، تأشيرات، وتأطير كامل.
+          </p>
+        </div>
+        <a href="#booking" onclick="setService('عمرة أو حج')" class="mt-6 text-xs font-extrabold text-brandCrimson hover:underline inline-flex items-center gap-1.5 transition">
+          <span>استفسر عن البرامج</span>
+          <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <!-- 3 -->
+      <div class="pro-card rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center mb-5">
+            <i data-lucide="building-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-base font-black text-brandNavy mb-2">حجز الفنادق</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            حجوزات فندقية مؤكدة في أرقى الفنادق داخل الجزائر وفي جميع الوجهات العالمية.
+          </p>
+        </div>
+        <a href="#booking" onclick="setService('حجز فندق')" class="mt-6 text-xs font-extrabold text-brandBlue hover:text-brandCrimson inline-flex items-center gap-1.5 transition">
+          <span>اطلب حجز فندق</span>
+          <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <!-- 4 -->
+      <div class="pro-card rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center mb-5">
+            <i data-lucide="ticket" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-base font-black text-brandNavy mb-2">حجز تذاكر السفر</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            حجز وإصدار تذاكر الطيران لمختلف شركات الطيران الدولية والداخلية بأسعار مدروسة.
+          </p>
+        </div>
+        <a href="#booking" onclick="setService('حجز تذاكر سفر')" class="mt-6 text-xs font-extrabold text-brandBlue hover:text-brandCrimson inline-flex items-center gap-1.5 transition">
+          <span>احجز تذكرتك</span>
+          <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+
+      <!-- 5 -->
+      <div class="pro-card rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="w-12 h-12 rounded-xl bg-red-50 text-brandCrimson flex items-center justify-center mb-5">
+            <i data-lucide="briefcase" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-base font-black text-brandNavy mb-2">استشارات سياحية</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            مرافقة وتوجيه حول ملفات التأشيرة، تخطيط مسارات السفر، واختيار الوجهة الأنسب.
+          </p>
+        </div>
+        <a href="#booking" onclick="setService('استشارة في الجانب السياحي')" class="mt-6 text-xs font-extrabold text-brandCrimson hover:underline inline-flex items-center gap-1.5 transition">
+          <span>احصل على استشارة</span>
+          <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم الثالث: العروض والبرامج السياحية -->
+  <section id="offers" class="py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-extrabold text-brandCrimson block mb-1.5">برامج مختارة</span>
+          <h2 class="text-2xl sm:text-4xl font-black text-brandNavy">أحدث العروض والوجهات المتاحة</h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2 text-xs font-bold">
+          <button type="button" onclick="filterOffers('الكل')" class="bg-brandNavy text-white px-4 py-2 rounded-lg cursor-pointer">الكل</button>
+          <button type="button" onclick="filterOffers('عمرة وحج')" class="bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg cursor-pointer">عمرة وحج</button>
+          <button type="button" onclick="filterOffers('رحلات خارجية')" class="bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg cursor-pointer">رحلات خارجية</button>
+          <button type="button" onclick="filterOffers('رحلات داخلية')" class="bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg cursor-pointer">رحلات داخلية</button>
+        </div>
+      </div>
+
+      <div id="offersGrid" class="grid grid-cols-1 md:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- القسم الرابع: حلول مخاوف السفر (مستوحى من هوية الوكالة بأسلوب احترافي) -->
+  <section id="guarantees" class="py-20 max-w-7xl mx-auto px-4 sm:px-8">
+    <div class="hero-mesh rounded-3xl p-8 sm:p-14 text-white shadow-xl">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-extrabold text-brandSky uppercase tracking-wider block mb-2">التزامنا مع كل مسافر</span>
+        <h2 class="text-2xl sm:text-3xl font-black leading-snug">
+          نُزيل عنك قلق السفر... ونتكفل بكافة التفاصيل
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+          <div class="w-11 h-11 rounded-xl bg-brandSky/20 text-brandSky flex items-center justify-center mb-4">
+            <i data-lucide="file-check-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-2">الإجراءات والأوراق</h3>
+          <p class="text-xs text-slate-200 leading-relaxed">
+            تجهيز ومتابعة ملفات التأشيرة، الحجوزات المؤكدة، ووثائق السفر بدقة تامة.
+          </p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+          <div class="w-11 h-11 rounded-xl bg-brandSky/20 text-brandSky flex items-center justify-center mb-4">
+            <i data-lucide="plane" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-2">رحلات طيران مريحة</h3>
+          <p class="text-xs text-slate-200 leading-relaxed">
+            اختيار أفضل شركات الطيران والمواعيد المناسبة مع متابعة مستمرة لمسار الرحلة.
+          </p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+          <div class="w-11 h-11 rounded-xl bg-brandSky/20 text-brandSky flex items-center justify-center mb-4">
+            <i data-lucide="wallet" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-2">وضوح التكاليف</h3>
+          <p class="text-xs text-slate-200 leading-relaxed">
+            عروض واضحة تناسب ميزانيتك بدون أي رسوم مفاجئة مع أفضل جودة إقامة.
+          </p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6">
+          <div class="w-11 h-11 rounded-xl bg-brandSky/20 text-brandSky flex items-center justify-center mb-4">
+            <i data-lucide="map-pin" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base mb-2">مرافقة وتوجيه مستمر</h3>
+          <p class="text-xs text-slate-200 leading-relaxed">
+            دعم وتواصل مباشر مع فريقنا قبل الانطلاق وطيلة فترة إقامتك في وجهتك.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم الخامس: استمارة الحجز والاستفسار المباشر -->
+  <section id="booking" class="py-16 max-w-5xl mx-auto px-4 sm:px-8">
+    <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-7 sm:p-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <span class="text-xs font-extrabold text-brandCrimson block">حجز واستفسار سريع</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-brandNavy leading-snug">صمّم رحلتك واطلب عرض سعر</h2>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            املأ بيانات رحلتك المطلوبة وسيتم تحويل طلبك منسقاً مباشرة إلى واتساب وكالة <strong class="text-brandNavy">Fierce Travel Services</strong>.
+          </p>
+          <div class="pt-4 border-t border-slate-100 space-y-3 text-xs font-bold text-brandNavy">
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="message-circle" class="w-4 h-4 text-brandCrimson"></i>
+              <span>واتساب الحجوزات: <a href="https://wa.me/213777854995" target="_blank" rel="noopener" dir="ltr" class="hover:text-brandBlue">+213 777 85 49 95</a></span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-brandBlue"></i>
+              <span>الهاتف المباشر: <a href="tel:+213795293038" dir="ltr" class="hover:text-brandBlue">+213 795 29 30 38</a></span>
+            </div>
+          </div>
+        </div>
+
+        <form onsubmit="submitBooking(event)" class="lg:col-span-7 bg-surfaceLight p-6 sm:p-8 rounded-2xl border border-slate-200/80 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="bName" class="block text-xs font-bold text-brandNavy mb-1.5">الاسم الكامل *</label>
+              <input type="text" id="bName" required placeholder="الاسم واللقب" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+            </div>
+            <div>
+              <label for="bPhone" class="block text-xs font-bold text-brandNavy mb-1.5">رقم الهاتف *</label>
+              <input type="tel" id="bPhone" required placeholder="05 / 06 / 07 ..." class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="bService" class="block text-xs font-bold text-brandNavy mb-1.5">الخدمة المطلوبة *</label>
+              <select id="bService" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+                <option value="رحلة منظمة داخل أو خارج البلاد">رحلة منظمة داخل أو خارج البلاد</option>
+                <option value="عمرة أو حج">عمرة أو حج</option>
+                <option value="حجز فندق">حجز فندق</option>
+                <option value="حجز تذاكر سفر">حجز تذاكر سفر</option>
+                <option value="استشارة في الجانب السياحي">استشارة في الجانب السياحي</option>
+              </select>
+            </div>
+            <div>
+              <label for="bDest" class="block text-xs font-bold text-brandNavy mb-1.5">الوجهة *</label>
+              <input type="text" id="bDest" required placeholder="مثال: مكة المكرمة، إسطنبول، تونس..." class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="bGuests" class="block text-xs font-bold text-brandNavy mb-1.5">عدد المسافرين</label>
+              <input type="text" id="bGuests" placeholder="مثال: شخصين بالغين" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+            </div>
+            <div>
+              <label for="bDate" class="block text-xs font-bold text-brandNavy mb-1.5">التاريخ المفضل</label>
+              <input type="text" id="bDate" placeholder="مثال: شهر جانفي 2027" class="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-xs font-semibold focus:outline-none focus:border-brandBlue">
+            </div>
+          </div>
+
+          <button type="submit" class="w-full btn-crimson text-white font-extrabold text-sm py-3.5 rounded-xl inline-flex items-center justify-center gap-2 cursor-pointer">
+            <span>إرسال الطلب عبر واتساب</span>
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- لوحة تحكم الإدارة (#admin) -->
+  <section id="admin" class="hidden py-10 max-w-5xl mx-auto px-4">
+    <div class="bg-white border border-brandBlue rounded-2xl p-6 sm:p-8 shadow-xl">
+      <div class="flex justify-between items-center border-b border-slate-100 pb-4 mb-6">
+        <div>
+          <span class="text-xs font-extrabold text-brandCrimson">ADMIN DASHBOARD</span>
+          <h3 class="text-lg font-black text-brandNavy">إضافة أو تعديل عروض السفر</h3>
+        </div>
+        <button type="button" onclick="toggleAdmin()" class="text-xs font-bold text-slate-500 hover:text-brandNavy px-3 py-1.5 border border-slate-200 rounded-lg cursor-pointer">إغلاق</button>
+      </div>
+      <form onsubmit="addOffer(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+        <input type="text" id="admTitle" required placeholder="عنوان العرض (مثال: عمرة شهر رجب - 15 يوم)" class="bg-surfaceLight border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        <select id="admCat" class="bg-surfaceLight border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+          <option value="عمرة وحج">عمرة وحج</option>
+          <option value="رحلات خارجية">رحلات خارجية</option>
+          <option value="رحلات داخلية">رحلات داخلية</option>
+        </select>
+        <input type="text" id="admPrice" required placeholder="السعر أو الوسم (مثال: ابتداءً من 165,000 دج)" class="bg-surfaceLight border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        <input type="url" id="admImg" placeholder="رابط صورة العرض (اختياري)" class="bg-surfaceLight border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        <textarea id="admDesc" rows="2" required placeholder="تفاصيل العرض..." class="sm:col-span-2 bg-surfaceLight border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs font-semibold"></textarea>
+        <button type="submit" class="sm:col-span-2 bg-brandNavy text-white font-extrabold text-xs py-3 rounded-xl cursor-pointer">+ نشر العرض فوراً</button>
+      </form>
+      <div id="adminOffersList" class="space-y-2"></div>
+    </div>
+  </section>
+
+  <!-- الفوتر والخريطة الدقيقة -->
+  <footer id="contact" class="bg-brandNavy text-white pt-16 pb-10 px-4 sm:px-8 mt-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+      
+      <div class="lg:col-span-4 space-y-4">
+        <div class="inline-block bg-white p-2.5 rounded-xl">
+          <img src="https://i.ibb.co/QF3SfNdS/920280902-122149884639220381-1688853771897986552-n.jpg" alt="Fierce Travel Services" class="h-11 w-auto object-contain">
+        </div>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          <strong>Fierce Travel Services</strong> — وكالة متخصصة في تنظيم الرحلات السياحية داخل وخارج البلاد، العمرة والحج، وحجوزات الفنادق وتذاكر الطيران.
+        </p>
+        <div class="flex flex-wrap gap-2.5 pt-1">
+          <a href="https://web.facebook.com/profile.php?id=61586611440153" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white hover:text-brandNavy text-xs font-bold px-4 py-2.5 rounded-xl transition">
+            فيسبوك
+          </a>
+          <a href="https://www.instagram.com/fierce.travel.services/?fbclid=IwY2xjawWGTyZleHRuA2FlbQIxMABwZG9mAWJyaWQRMWdEV1VtbTd4NFBLSHVXSW1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf_6TeRsC0BIgCxqCbq9cUlR25FyRMbWpw8wk846exYo_th8tFqkk1N2evXfk_aem_Lg9L6AYHMNSvybu75ThKcQ" target="_blank" rel="noopener" class="bg-white/10 hover:bg-white hover:text-brandNavy text-xs font-bold px-4 py-2.5 rounded-xl transition">
+            إنستغرام
+          </a>
+          <a href="https://wa.me/213777854995" target="_blank" rel="noopener" class="btn-crimson text-xs font-extrabold px-4 py-2.5 rounded-xl">
+            واتساب مباشر
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 space-y-3">
+        <h4 class="text-sm font-black text-white mb-3">بيانات التواصل</h4>
+        <ul class="space-y-3 text-xs text-slate-300">
+          <li class="flex items-center gap-3">
+            <i data-lucide="phone" class="w-4 h-4 text-brandSky shrink-0"></i>
+            <a href="tel:+213795293038" dir="ltr" class="hover:text-white font-bold">+213 795 29 30 38</a>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="message-circle" class="w-4 h-4 text-brandCrimson shrink-0"></i>
+            <a href="https://wa.me/213777854995" target="_blank" rel="noopener" dir="ltr" class="hover:text-white font-bold">+213 777 85 49 95 (WhatsApp)</a>
+          </li>
+          <li class="flex items-center gap-3">
+            <i data-lucide="mail" class="w-4 h-4 text-brandSky shrink-0"></i>
+            <a href="mailto:fierce.travel@hotmail.com" class="hover:text-white font-bold">fierce.travel@hotmail.com</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h4 class="text-sm font-black text-white">موقع الوكالة</h4>
+          <a href="https://www.google.com/maps?q=36.358891,6.61855" target="_blank" rel="noopener" class="text-xs font-bold text-brandSky hover:underline">
+            فتح في خرائط جوجل ↗
+          </a>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-white/15 h-40">
+          <iframe 
+            title="موقع Fierce Travel Services"
+            src="https://maps.google.com/maps?q=36.358891,6.61855&hl=ar&z=15&output=embed" 
+            class="w-full h-full border-0" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto text-center text-[11px] text-slate-400 pt-6">
+      © 2026 Fierce Travel Services — جميع الحقوق محفوظة.
+    </div>
+  </footer>
+
+  <script>
+    const FIERCE_OFFERS = [
+      {
+        id: "ft-1",
+        category: "عمرة وحج",
+        title: "برامج العمرة الميسّرة — فنادق قريبة من الحرم",
+        price: "حجز مفتوح",
+        image: "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=900&q=85",
+        desc: "تشمل التأشيرة، تذاكر الطيران، الإقامة في مكة المكرمة والمدينة المنورة، والتنقلات مع مرافقة."
+      },
+      {
+        id: "ft-2",
+        category: "رحلات خارجية",
+        title: "رحلات منظمة إلى إسطنبول وتونس وأشهر الوجهات",
+        price: "برامج متنوعة",
+        image: "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=900&q=85",
+        desc: "إقامة فندقية راقية مع وجبة الإفطار، استقبال من المطار، وجولات سياحية يومية منظمة."
+      },
+      {
+        id: "ft-3",
+        category: "رحلات داخلية",
+        title: "اكتشف جمال الجزائر — رحلات الصحراء والساحل",
+        price: "عروض العائلات",
+        image: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=85",
+        desc: "رحلات منظمة إلى أجمل المدن السياحية والصحراوية في الجزائر مع إقامة مريحة وبرامج متكاملة."
+      }
+    ];
+
+    let activeCategory = "الكل";
+
+    function renderOffers() {
+      const grid = document.getElementById("offersGrid");
+      const filtered = activeCategory === "الكل"
+        ? FIERCE_OFFERS
+        : FIERCE_OFFERS.filter(item => item.category === activeCategory);
+
+      grid.innerHTML = filtered.map(offer => {
+        const waMsg = encodeURIComponent(`السلام عليكم Fierce Travel Services، أرغب في الاستفسار عن عرض: *${offer.title}*`);
+        return `
+          <article class="pro-card rounded-2xl overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="h-52 relative overflow-hidden bg-brandNavy">
+                <img src="${offer.image || 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=900&q=85'}" alt="${offer.title}" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                <span class="absolute top-3 right-3 bg-brandNavy/90 text-white text-[11px] font-bold px-3 py-1 rounded-lg">${offer.category}</span>
+                <span class="absolute bottom-3 left-3 bg-brandCrimson text-white text-[11px] font-extrabold px-3 py-1 rounded-lg">${offer.price}</span>
+              </div>
+              <div class="p-6">
+                <h3 class="text-base font-black text-brandNavy mb-2 leading-snug">${offer.title}</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">${offer.desc}</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-3 border-t border-slate-100">
+              <a href="https://wa.me/213777854995?text=${waMsg}" target="_blank" rel="noopener" class="w-full bg-brandNavy hover:bg-brandCrimson text-white font-bold text-xs py-3 rounded-xl inline-flex items-center justify-center gap-2 transition">
+                <span>استفسر واحجز عبر واتساب</span>
+                <i data-lucide="arrow-up-left" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      renderAdminList();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterOffers(cat) {
+      activeCategory = cat;
+      renderOffers();
+    }
+
+    function setService(val) {
+      const sel = document.getElementById("bService");
+      if (sel) sel.value = val;
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById("bName").value.trim();
+      const phone = document.getElementById("bPhone").value.trim();
+      const service = document.getElementById("bService").value;
+      const dest = document.getElementById("bDest").value.trim();
+      const guests = document.getElementById("bGuests").value.trim() || "غير محدد";
+      const date = document.getElementById("bDate").value.trim() || "مرن";
+
+      const msg = encodeURIComponent(
+        `السلام عليكم *Fierce Travel Services*\n` +
+        `طلب حجز / تسعيرة جديدة:\n` +
+        `• *الاسم:* ${name}\n` +
+        `• *الهاتف:* ${phone}\n` +
+        `• *الخدمة:* ${service}\n` +
+        `• *الوجهة:* ${dest}\n` +
+        `• *المسافرون:* ${guests}\n` +
+        `• *التاريخ:* ${date}`
+      );
+
+      window.open(`https://wa.me/213777854995?text=${msg}`, "_blank");
+      e.target.reset();
+    }
+
+    function toggleAdmin() {
+      const el = document.getElementById("admin");
+      el.classList.toggle("hidden");
+      if (!el.classList.contains("hidden")) el.scrollIntoView({ behavior: "smooth" });
+    }
+
+    function renderAdminList() {
+      const list = document.getElementById("adminOffersList");
+      if (!list) return;
+      list.innerHTML = FIERCE_OFFERS.map(o => `
+        <div class="flex justify-between items-center bg-surfaceLight px-4 py-2.5 rounded-xl border border-slate-200 text-xs">
+          <span><strong class="text-brandNavy">${o.title}</strong> (${o.category})</span>
+          <button type="button" onclick="deleteOffer('${o.id}')" class="text-brandCrimson font-bold hover:underline cursor-pointer">حذف</button>
+        </div>
+      `).join("");
+    }
+
+    function addOffer(e) {
+      e.preventDefault();
+      FIERCE_OFFERS.unshift({
+        id: "ft-" + Date.now(),
+        title: document.getElementById("admTitle").value.trim(),
+        category: document.getElementById("admCat").value,
+        price: document.getElementById("admPrice").value.trim(),
+        image: document.getElementById("admImg").value.trim(),
+        desc: document.getElementById("admDesc").value.trim()
+      });
+      renderOffers();
+      e.target.reset();
+      alert("تم نشر العرض بنجاح!");
+    }
+
+    function deleteOffer(id) {
+      const idx = FIERCE_OFFERS.findIndex(o => o.id === id);
+      if (idx > -1) FIERCE_OFFERS.splice(idx, 1);
+      renderOffers();
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderOffers();
+      if (window.lucide) lucide.createIcons();
+      if (window.location.hash === "#admin") toggleAdmin();
+    });
+  </script>
+</body>
+</html>
